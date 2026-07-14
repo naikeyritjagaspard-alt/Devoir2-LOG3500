@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tableau de Bord Météo</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🌤 Tableau de Bord Météo Dynamique</h1>
+    <p>Consultez la météo actuelle de n'importe quelle ville.</p>
+</header>
+
+<main>
+
+<section class="search-section">
+
+<form id="weatherForm">
+
+<label for="city">Nom de la ville</label>
+
+<input
+type="text"
+id="city"
+placeholder="Ex : Jacmel"
+aria-describedby="errorMessage"
+aria-invalid="false"
+required>
+
+<button type="submit">
+Rechercher
+</button>
+
+<p id="errorMessage" class="error"></p>
+
+</form>
+
+</section>
+
+<section class="loading">
+
+<p id="loading" hidden>
+Chargement...
+</p>
+
+</section>
+
+<section id="weatherCard" class="card" hidden>
+
+<h2 id="cityName"></h2>
+
+<p>
+Pays :
+<span id="country"></span>
+</p>
+
+<p>
+🌡 Température :
+<span id="temperature"></span>
+°C
+</p>
+
+<p>
+💨 Vent :
+<span id="wind"></span>
+km/h
+</p>
+
+<p>
+☁ Conditions :
+<span id="weatherDescription"></span>
+</p>
+
+</section>
+
+</main>
+
+<footer>
+
+<p>
+Projet réalisé en HTML5, CSS3 et JavaScript avec Open-Meteo API.
+</p>
+
+</footer>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>
